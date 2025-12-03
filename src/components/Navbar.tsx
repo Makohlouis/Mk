@@ -1,4 +1,3 @@
-import React from 'react'
 import { useState } from 'react'
 
 import amazingViews from "../assets/icons/Amazing views.png"
@@ -19,7 +18,6 @@ import skiing from "../assets/icons/Skiing.png"
 function Nav() {
     // use state function
     const [lineB, setLineB] = useState("Amazing views");
-    const [menuOpen, setMenuOpen] = useState(false);
 
     // list of icons and their text
     let iconsAndText = [
